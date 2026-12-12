@@ -4,6 +4,7 @@ The BMC Joy PCB is a compact joystick adapter board that brings classic DB9 joys
 
 * [BMC64](https://accentual.com/bmc64/) users who want authentic 1 or 2 joystick ports on a minimal build
 * [8-bit PC Pi Compile](https://github.com/aminch/8-bit-pc-pi-compile) is built to run VICE on top of Pi OS Lite
+* [BMA800XL](https://github.com/aminch/bma800xl) for those who want to use original joysticks on Atari 8bit 
 
 All project assets (BOM, Gerbers, schematic, images) are included in this repository for DIY fabrication and personal experimentation.
 
