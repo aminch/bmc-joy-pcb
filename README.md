@@ -3,8 +3,8 @@
 The BMC Joy PCB is a compact joystick adapter board that brings classic DB9 joystick ports (Atari / Commodore style) to modern Raspberry Pi based retro builds. It is compatible with:
 
 * [BMC64](https://github.com/randyrossi/bmc64) users who want authentic 1 or 2 joystick ports on a minimal build
-* [8-bit PC Pi Compile](https://github.com/aminch/8-bit-pc-pi-compile) is built to run VICE on top of Pi OS Lite
 * [BMA800XL](https://github.com/aminch/bma800xl) for those who want to use original joysticks on Atari 8bit
+* [8-bit PC Pi Compile](https://github.com/aminch/8-bit-pc-pi-compile) is built to run VICE on top of Pi OS Lite
 
 **For new builds: [order v1.3 from JLCPCB](#order-v13-from-jlcpcb) with top-side assembly.** JLCPCB fits the surface-mount parts; you supply and solder the GPIO header and two DB9 connectors.
 
@@ -36,8 +36,10 @@ The BMC Joy PCB is a compact joystick adapter board that brings classic DB9 joys
 4. Upload the JLCPCB BOM and CPL from the release when prompted.
 5. Review the part matches and placement preview before ordering. Make sure all 17 surface-mount parts are included. Check the orientation of the regulator (`REG`) and the four ESD protection chips (`ESD1`–`ESD4`).
 
-> [!NOTE]
-> The v1.3 BOM was generated in December 2026 using Hydrogen by [Adom](https://adom.inc/). Supplier listings and stock can change. Before ordering, verify the part numbers, footprints, quantities, and availability, and check that any proposed substitutions match the schematic and PCB.
+> [!WARNING]
+> **Order at your own risk.** The v1.3 BOM was generated in December 2026 using Hydrogen by [Adom](https://adom.inc/). Supplier listings and stock can change. Before paying, verify the board settings, part numbers, footprints, quantities, availability, and component placement in JLCPCB's preview. Check any substitutions against the schematic and PCB.
+>
+> The BMC Joy PCB project is **not responsible** for ordering mistakes, manufacturing or assembly errors, or the cost of replacement boards.
 
 ## Finish assembly
 
@@ -116,7 +118,8 @@ If you want to hand-solder the board, v1.0 is a simpler starting point. See the 
 The v1.3 PCB was designed with help from Hydrogen by [Adom](https://adom.inc/).
 
 - [v1.3 schematic](schematics/Schematic_BMC-joy-PCB_v1.3.png)
-- [Full v1.3 parts list](bom/bom.md) and [Digi-Key BOM CSV](bom/digikey-bom-v1.3.csv) for sourcing parts separately. Use the JLCPCB BOM from the v1.3 release for factory assembly.
+- [v1.3 BOM](bom/bom.md) for DIY parts.
+- [v1.3 release](https://github.com/aminch/bmc-joy-pcb/releases/tag/V1.3) for JLCPCB assembly files.
 
 ---
 
