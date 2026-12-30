@@ -129,13 +129,15 @@ The v1.3 PCB was designed with help from Hydrogen by [Adom](https://adom.inc/).
 
 Switched to a JLCPCB assembled design:
 
-* 1 kΩ series resistors (R1–R10) between each joystick line and the Pi GPIO pins, so a fault on a joystick line cannot drive a GPIO pin directly.
+* 1 kΩ series resistors (R1–R10) between each joystick line and the Pi GPIO pins, so a fault on a joystick line can only pass a small current into a GPIO pin.
 * Input and output capacitors (C1, C2) on the regulator.
-* All SMD parts on the top side for single-sided assembly.
+* All SMD parts are now on the top side for single-sided assembly.
 * Parts changed to JLCPCB basic / preferred parts: HT7550-1 regulator and SRV05-4 ESD protection (SOT-23-6).
+* Joystick 5 V supply is now rated 100 mA (was 250 mA on v1.0).
 * Ground pour added on the top layer, stitched to the bottom pour with vias, and wider power traces.
 * Extra Pi GND pins connected.
 * `GPIO1` / `GPIO2` port labels on the silkscreen, matching the BMC64 Joyports names (GPIO1 is J1).
+* Pin 1 marks for the ESD parts on the silkscreen.
 * JLCPCB BOM and CPL files, and a Digi-Key BOM file.
 
 ### 1.0 (2025-08)
