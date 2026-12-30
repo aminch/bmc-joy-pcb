@@ -1,6 +1,11 @@
 # Bill of Materials (BOM)
 
-All of the parts needed to build a v1.3 board.
+**For v1.3, we recommend [ordering from JLCPCB with assembly](../README.md#order-v13-from-jlcpcb).** JLCPCB fits the surface-mount parts; you only need to buy and solder the GPIO header and two DB9 connectors.
+
+If you'd rather assemble a bare board yourself, the table below lists the parts you'll need.
+
+> [!NOTE]
+> This v1.3 BOM was generated in December 2026 using Hydrogen by [Adom](https://adom.inc/). Supplier listings and stock can change. Before ordering, verify part numbers, quantities, footprints, and availability. Check any substitutions against the [v1.3 schematic](../schematics/Schematic_BMC-joy-PCB_v1.3.png) and PCB.
 
 | Index | Reference | Manufacturer Part Number | Manufacturer Name | Description | Quantity | Digi-Key Part Number | Datasheet |
 |-------|-----------|--------------------------|-------------------|-------------|----------|----------------------|-----------|
@@ -16,19 +21,6 @@ The DEBUG header (1x3, 2.54 mm pitch) is optional and not listed.
 ## Digi-Key BOM file
 
 [digikey-bom-v1.3.csv](digikey-bom-v1.3.csv) lists the parts for one board. Upload it to Digi-Key's BOM Manager, or use "Upload a List" from the cart, then multiply the quantities by the number of boards you are building.
-
-## JLCPCB assembly
-
-To have JLCPCB fit the SMD parts, upload the BOM and CPL files from [`gerbers/`](../gerbers/) along with the Gerber zip. They use these JLCPCB / LCSC parts:
-
-| Reference | Part | LCSC |
-|-----------|------|------|
-| R1–R10 | UNI-ROYAL 0603WAF1001T5E, 1 kΩ 0603 | C21190 |
-| C1, C2 | Samsung CL10A106MA8NRNC, 10 µF 25 V X5R 0603 | C96446 |
-| REG | Holtek HT7550-1, 5 V LDO, SOT-89 | C16106 |
-| ESD1–ESD4 | SRV05-4, 4-line ESD array, SOT-23-6 | C7420376 |
-
-The DB9 connectors, GPIO header and DEBUG header are not in the JLCPCB files. Solder those yourself.
 
 ## Substitutes
 
