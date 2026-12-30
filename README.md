@@ -62,7 +62,7 @@ The v1.3 adapter is shown below:
 
 ### Optional debug port
 
-The `DEBUG` header exposes the Raspberry Pi's UART transmit (TX) and receive (RX) signals. You can leave it unpopulated for normal joystick use.
+The `DEBUG` header exposes the Raspberry Pi's UART signals: **GND, TX, RX**. Use a **3.3 V logic** UART adapter only. Do not connect 5 V logic. You can leave the header unpopulated for normal joystick use.
 
 > [!NOTE]
 > UART debugging requires software support. Check your software's documentation or ask its maintainers whether your version supports it and how to enable it. See [Debugging BMC64](https://github.com/aminch/bmc64-pcb#debugging-bmc64) for an example.
@@ -133,7 +133,7 @@ Switched to a JLCPCB assembled design:
 * Input and output capacitors (C1, C2) on the regulator.
 * All SMD parts are now on the top side for single-sided assembly.
 * Parts changed to JLCPCB basic / preferred parts: HT7550-1 regulator and SRV05-4 ESD protection (SOT-23-6).
-* Joystick 5 V supply is now rated 100 mA (was 250 mA on v1.0).
+* The joystick supply regulator is rated for 100 mA (the v1.0 regulator was rated for 250 mA).
 * Ground pour added on the top layer, stitched to the bottom pour with vias, and wider power traces.
 * Extra Pi GND pins connected.
 * `GPIO1` / `GPIO2` port labels on the silkscreen, matching the BMC64 Joyports names (GPIO1 is J1).
